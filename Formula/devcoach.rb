@@ -1,8 +1,8 @@
 class Devcoach < Formula
   desc "Learn from the code your AI writes, one short local lesson at a time"
   homepage "https://github.com/UltimaPhoenix/dev-coach"
-  url "https://registry.npmjs.org/devcoach/-/devcoach-2.11.0.tgz"
-  sha256 "5cfffcec6f590d258d2ac8bc4e90159876b27d225ed5ece15ce376b8852067d5"
+  url "https://registry.npmjs.org/devcoach/-/devcoach-2.11.1.tgz"
+  sha256 "496c417e4e98b001f169bf4789494271b82cd0f3360d62b7f32b99b65fec2620"
   license "AGPL-3.0-only"
 
   depends_on "node"
